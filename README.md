@@ -12,3 +12,6 @@ A Java 21 + JavaFX desktop telemetry and benchmarking suite bridging OS kernel a
 ~~~powershell
 mvn clean javafx:run
 ~~~
+
+## Download Standalone Windows App
+Download **SystemPulseOS-Windows-x64.zip** (no Java installation required) from [GitHub Releases](https://github.com/shekshaheedbaba-max/OS-SIMULATOR/releases/latest).
